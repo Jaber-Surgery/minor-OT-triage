@@ -404,7 +404,7 @@ if __name__ == "__main__":
 # ------------------------------------------------------------------ download slide (Version A)
 import segno as _segno
 
-REPO_URL = "https://github.com/EndearingSOAB/Jaber-Surgical-Minor-OT-Triage"
+REPO_URL = "https://github.com/jaber-surgery/minor-ot-triage"
 URL_PROTOCOL = REPO_URL + "/releases/latest/download/Minor-OT-Triage-Clinic-Referral-Protocol.pdf"
 URL_LECTURE = REPO_URL + "/releases/latest/download/Minor-OT-Triage-Lecture.pdf"
 

@@ -1,13 +1,16 @@
 #!/bin/sh
-# One-time publish: creates the public GitHub repo, pushes the sources,
+# One-time publish: creates the public repo inside the jaber-surgery
+# organization, pushes the sources,
 # and publishes release v1.0 with the two PDFs attached (these are the
 # files whose downloads GitHub counts).
 #
-# Needs the GitHub CLI, signed in:  gh auth login
+# Needs: the jaber-surgery organization already created on github.com
+#        (github.com/organizations/new; GitHub has no command for this),
+#        and the GitHub CLI, signed in:  gh auth login
 # Run from the repository folder:    sh scripts/publish.sh
 set -e
 
-REPO="EndearingSOAB/Jaber-Surgical-Minor-OT-Triage"
+REPO="jaber-surgery/minor-ot-triage"
 PROTOCOL="release/Minor-OT-Triage-Clinic-Referral-Protocol.pdf"
 LECTURE="release/Minor-OT-Triage-Lecture.pdf"
 
@@ -16,6 +19,7 @@ for f in "$PROTOCOL" "$LECTURE"; do
 done
 
 gh auth status >/dev/null 2>&1 || { echo "Sign in first: gh auth login"; exit 1; }
+gh api "orgs/${REPO%%/*}" >/dev/null 2>&1 || { echo "Create the ${REPO%%/*} organization on github.com first."; exit 1; }
 
 if gh repo view "$REPO" >/dev/null 2>&1; then
   echo "Repo already exists: $REPO"

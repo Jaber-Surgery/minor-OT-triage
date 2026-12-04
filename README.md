@@ -1,6 +1,6 @@
 # Jaber Surgical Minor OT Triage
 
-![Downloads](https://img.shields.io/github/downloads/EndearingSOAB/Jaber-Surgical-Minor-OT-Triage/total?label=downloads)
+![Downloads](https://img.shields.io/github/downloads/jaber-surgery/minor-ot-triage/total?label=downloads)
 
 The referral protocol for the General Surgery minor OT triage clinic at Jaber Al-Ahmad Hospital, and the lecture that teaches it to the junior doctors who run the clinic.
 
@@ -8,8 +8,8 @@ The referral protocol for the General Surgery minor OT triage clinic at Jaber Al
 
 | File | Link |
 |---|---|
-| Minor OT Triage Clinic Referral Protocol (PDF, 2 pages) | [Download](https://github.com/EndearingSOAB/Jaber-Surgical-Minor-OT-Triage/releases/latest/download/Minor-OT-Triage-Clinic-Referral-Protocol.pdf) |
-| Minor OT Triage lecture slides (PDF) | [Download](https://github.com/EndearingSOAB/Jaber-Surgical-Minor-OT-Triage/releases/latest/download/Minor-OT-Triage-Lecture.pdf) |
+| Minor OT Triage Clinic Referral Protocol (PDF, 2 pages) | [Download](https://github.com/jaber-surgery/minor-ot-triage/releases/latest/download/Minor-OT-Triage-Clinic-Referral-Protocol.pdf) |
+| Minor OT Triage lecture slides (PDF) | [Download](https://github.com/jaber-surgery/minor-ot-triage/releases/latest/download/Minor-OT-Triage-Lecture.pdf) |
 
 The links, and the QR codes on the last lecture slide, always fetch the newest release.
 
@@ -31,7 +31,7 @@ Every patient seen in the clinic must have a note written in the system.
 GitHub counts each download of a file attached to a release. The badge above shows the total. For a per-file count, run:
 
 ```sh
-scripts/download-count.sh EndearingSOAB/Jaber-Surgical-Minor-OT-Triage
+scripts/download-count.sh jaber-surgery/minor-ot-triage
 ```
 
 Files opened from the repository's own folders are not counted, so the PDFs are published only as release files.
