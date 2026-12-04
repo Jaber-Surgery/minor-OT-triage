@@ -1,0 +1,8 @@
+# The PDFs are published as release files (so downloads are counted), not committed.
+release/
+*.pdf
+source/lecture/export_*.html
+source/lecture/preview_*
+source/lecture/A/
+source/lecture/B/
+node_modules/

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Minor OT Triage Clinic Referral Protocol - General Surgery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* Local copies of the same three Google Fonts families, so the PDF builds offline. */
+@font-face { font-family: "Instrument Serif"; font-style: normal; font-weight: 400;
+  src: url("../fonts/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Serif"; font-style: italic; font-weight: 400;
+  src: url("../fonts/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 400;
+  src: url("../fonts/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-style: italic; font-weight: 400;
+  src: url("../fonts/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 500;
+  src: url("../fonts/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 600;
+  src: url("../fonts/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 700;
+  src: url("../fonts/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400;
+  src: url("../fonts/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 500;
+  src: url("../fonts/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 600;
+  src: url("../fonts/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-600-normal.woff2") format("woff2"); }
+
+:root {
+  --paper: #F7F5F0;
+  --ink: #141413;
+  --accent: #D94E1F;
+  /* protocol colour code, carried over from the previous sheet */
+  --excl: #B23A3A;  --incl: #2E7D4F;  --incl-lt: #E9F4EC;
+  --a: #BDE6DD;  --a-dk: #2A8C7A;  --a-lt: #E8F6F3;   /* Box A  teal     */
+  --b: #C4D8F3;  --b-dk: #3A6FB5;  --b-lt: #EAF1FB;   /* Box B  blue     */
+  --c: #DACBF0;  --c-dk: #7A55B8;  --c-lt: #F3EEFA;   /* Box C  lavender */
+  --d: #DFE3E8;  --d-dk: #6B7280;  --d-lt: #F1F2F4;   /* Box D  grey     */
+  --serif: "Instrument Serif", Georgia, serif;
+  --sans: "IBM Plex Sans", Helvetica, Arial, sans-serif;
+  --mono: "IBM Plex Mono", Menlo, monospace;
+  --arrow: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='15' height='8' viewBox='0 0 15 8'><path d='M0 4h13.5M10.5 1l3 3-3 3' fill='none' stroke='%23D94E1F' stroke-width='1.1'/></svg>");
+}
+
+@page {
+  size: A4;
+  margin: 18mm;
+  background: #F7F5F0;
+  @bottom-left {
+    content: "Minor OT Triage Clinic Referral Protocol  /  General Surgery  /  Jaber Al-Ahmad Hospital";
+    font: 500 5.8pt "IBM Plex Mono", monospace; letter-spacing: .07em; text-transform: uppercase;
+    color: #141413; vertical-align: bottom; padding-bottom: 7mm;
+  }
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    font: 500 5.8pt "IBM Plex Mono", monospace; letter-spacing: .07em;
+    color: #141413; vertical-align: bottom; padding-bottom: 7mm;
+  }
+}
+
+* { box-sizing: border-box; border-radius: 0; box-shadow: none; }
+html, body { margin: 0; padding: 0; background: var(--paper); }
+body {
+  color: var(--ink);
+  font: 400 7.7pt/1.2 var(--sans);
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+p { margin: 0; }
+b, strong { font-weight: 600; }
+
+/* ---- shared pieces ---- */
+.lab { font: 500 5.8pt/1.45 var(--mono); letter-spacing: .09em; text-transform: uppercase; }
+.ref { font: 600 .84em/1 var(--mono); letter-spacing: .04em; text-transform: uppercase;
+       color: var(--ink); padding: .8pt 2.2pt .4pt; white-space: nowrap; }
+.ref.a { background: var(--a); } .ref.b { background: var(--b); }
+.ref.c { background: var(--c); } .ref.d { background: var(--d); }
+
+.row { display: grid; grid-template-columns: 26% 74%; border-top: 1px solid var(--ink);
+       padding: .65mm 0 .75mm; break-inside: avoid; }
+.side { padding-right: 5mm; }
+.side.step { display: flex; gap: 2.4mm; align-items: flex-start; }
+.num { font: 400 31pt/.74 var(--serif); color: var(--accent); min-width: 7.2mm; padding-top: .4mm; }
+.q { font-weight: 600; font-size: 8.1pt; line-height: 1.18; margin-top: .3mm; }
+.qnote { font-size: 7pt; line-height: 1.3; margin-top: .8mm; }
+
+/* ---- masthead ---- */
+.kicker { display: flex; justify-content: space-between; padding-bottom: 1.2mm; }
+h1 { font: 400 28pt/.92 var(--serif); letter-spacing: -.012em; margin: 0 0 1.3mm; white-space: nowrap; }
+.deck { font: 400 11.5pt/1.1 var(--serif); font-style: italic; }
+.must { font-weight: 700; font-size: 8pt; line-height: 1.3; }
+.metanote { font-size: 6.9pt; line-height: 1.3; margin-top: 1.3mm; }
+.howto { padding-top: 1.5mm; padding-bottom: 1.7mm; }
+.howto .main { font-size: 8.3pt; line-height: 1.36; }
+.howto .main .lab { margin-bottom: .5mm; }
+.index { border-top: 1px solid var(--ink); padding: .9mm 0 .95mm; display: flex;
+         justify-content: space-between; align-items: center; }
+.index span { font: 500 5.2pt/1 var(--mono); letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
+.index span b { color: var(--accent); font-weight: 600; }
+.index i { width: 3.6mm; height: 1.9mm; background: var(--arrow) center / contain no-repeat; flex: none; }
+.index .end { background: var(--incl); color: #fff; padding: 1.4pt 3.5pt 1.2pt; }
+
+/* ---- section heads: red = exclusion, green = inclusion ---- */
+.sechead { display: grid; grid-template-columns: 50mm 1fr; align-items: baseline;
+           padding: 1mm 2.2mm .95mm; break-after: avoid; color: #fff; }
+.sechead.excl { background: var(--excl); }
+.sechead.incl { background: var(--incl); margin-top: .2mm; }
+.sechead + .row { border-top: 0; }
+h2 { font: 400 14.5pt/1 var(--serif); margin: 0; letter-spacing: -.005em; }
+.sechead .lab { font-size: 6pt; }
+
+/* ---- condition / destination tables ---- */
+table { width: 100%; border-collapse: collapse; }
+td { vertical-align: top; padding: 0; }
+.rt td { padding: .38mm 0 .42mm; border-top: .5px solid var(--ink); }
+.rt tr:first-child td { border-top: 0; padding-top: 0; }
+.rt tr:last-child td { padding-bottom: 0; }
+.rt td.c { width: 55%; padding-right: 3.5mm; }
+.rt tr.note td { border-top: 0; padding-top: 0; }
+.rt td.d { padding-left: 5.6mm; background: var(--arrow) 0 1.18mm / 4.2mm 2.2mm no-repeat; }
+.rt tr:first-child td.d { background-position: 0 .78mm; }
+
+ul.sq { list-style: none; margin: 0; padding: 0; }
+ul.sq li { position: relative; padding-left: 2.8mm; break-inside: avoid; }
+ul.sq li::before { content: ""; position: absolute; left: 0; top: .5em; width: 1mm; height: 1mm; background: var(--ink); }
+ul.two { columns: 2; column-gap: 5mm; }
+
+/* ---- label / value tables ---- */
+.kv td { padding: .72mm 0 .78mm; border-top: .5px solid var(--ink); }
+.kv tr:first-child td { border-top: 0; padding-top: 0; }
+.kv tr:last-child td { padding-bottom: 0; }
+.kv td.k { width: 24%; padding-right: 3mm; font: 500 5.8pt/1.5 var(--mono); letter-spacing: .08em;
+           text-transform: uppercase; padding-top: 1.1mm; }
+.kv tr:first-child td.k { padding-top: .35mm; }
+
+.row.inc { background: var(--incl-lt); padding: 1.4mm 2.2mm 1.5mm; grid-template-columns: 50mm 1fr; }
+.accept { font: 400 21pt/.9 var(--serif); font-style: italic; margin-top: .3mm; color: var(--incl); }
+
+/* ---- page 2: reference boxes, one colour each ---- */
+.p2 { break-before: page; }
+.p2head { display: grid; grid-template-columns: 30% 70%; align-items: baseline; padding-bottom: 2.6mm; }
+.p2head h2 { font-size: 27pt; }
+.p2 .row { padding: 3mm 0 3.4mm; font-size: 8.3pt; line-height: 1.34; }
+.box .side.step { align-self: start; margin-right: 5mm; padding: 2.2mm 2.5mm 2.4mm 2.6mm; border-left: 5px solid; }
+.box .num { font-size: 40pt; min-width: 9.5mm; }
+.box .q { font-size: 9pt; margin-top: .2mm; }
+.box .kv td { padding: .7mm 0 .8mm 2.4mm; }
+.box .kv tr:first-child td { padding-top: .7mm; }
+.box .kv tr:last-child td { padding-bottom: .8mm; }
+.box .kv td.k { width: 27%; padding-top: 1.2mm; padding-left: 2.2mm; }
+.box .kv tr:first-child td.k { padding-top: 1.2mm; }
+.box .kv { border-top: .5px solid var(--ink); border-bottom: .5px solid var(--ink); }
+.box.a .side { background: var(--a); border-color: var(--a-dk); } .box.a .num { color: var(--a-dk); } .box.a td.k { background: var(--a-lt); }
+.box.b .side { background: var(--b); border-color: var(--b-dk); } .box.b .num { color: var(--b-dk); } .box.b td.k { background: var(--b-lt); }
+.box.c .side { background: var(--c); border-color: var(--c-dk); } .box.c .num { color: var(--c-dk); } .box.c td.k { background: var(--c-lt); }
+.box.d .side { background: var(--d); border-color: var(--d-dk); } .box.d .num { color: var(--d-dk); } .box.d td.k { background: var(--d-lt); }
+.p2 .row.box { border-top: 0; padding-top: 0; padding-bottom: 2.2mm; }
+
+/* ---- approval / signature ---- */
+.approval { border-top: 3px double var(--ink); margin-top: 0; padding-top: 2.4mm; break-inside: avoid; }
+.approval .q { font-size: 9pt; }
+.sig { display: grid; grid-template-columns: 1fr 38mm; column-gap: 8mm; }
+.sig .line { border-bottom: 1px solid var(--ink); height: 10mm; }
+.sig .cap { margin-top: 1.4mm; font-size: 8pt; line-height: 1.35; }
+.sig .cap b { font-size: 8.6pt; }
+.creator { grid-column: 2; margin-top: 3.2mm; font: 400 6.2pt/1.4 var(--mono); letter-spacing: .03em; }
+mark { background: #FFF176; color: inherit; padding: 0 .6pt; }
+
+.howhead { margin-bottom: .6mm; }
+.rule { display: flex; align-items: baseline; gap: 2mm; margin-bottom: .45mm; }
+.rule .yes, .rule .no { font: 600 6.4pt/1 var(--mono); letter-spacing: .06em; color: #fff; padding: 1pt 3pt .8pt; min-width: 7.5mm; text-align: center; flex: none; }
+.rule .yes { background: var(--excl); }
+.rule .no { background: var(--incl); }
+.howfoot { margin-top: .5mm; font-size: 7.6pt; }
+.lab.nx { color: var(--incl); font-weight: 700; font-size: 6.2pt; margin-top: 1mm; }
+</style>
+</head>
+<body>
+
+<!-- ================================================================ PAGE 1 -->
+<header>
+  <div class="kicker"><p class="lab">General Surgery / Triage clinic</p><p class="lab">Jaber Al-Ahmad Hospital / Department of Surgery</p></div>
+  <h1>Minor OT Triage Clinic Referral Protocol</h1>
+</header>
+
+<section class="row howto">
+  <div class="side">
+    <p class="must"><mark>You <u>MUST</u> write a note in the system for every patient, especially revisits</mark> <span class="ref d">Box D</span></p>
+  </div>
+  <div class="main"><p class="howhead"><b>How to use.</b> Start at step 1. Answer each question YES or NO. Unsure? Treat it as YES.</p><p class="rule"><span class="yes">YES</span><b>STOP.</b> Refer to the service shown. Do not go to the next step.</p><p class="rule"><span class="no">NO</span><b>Go to the next step.</b> Only if all six steps are NO: refer to minor OT.</p></div>
+</section>
+
+
+<div class="sechead excl">
+  <h2>Exclusion criteria</h2>
+  <p class="lab">Yes to any line: stop and refer. No to every line: go to the next step.</p>
+</div>
+
+<section class="row">
+  <div class="side step"><span class="num">1</span><div><p class="q">Is it infected?</p><p class="lab nx">If NO: go to step 2</p></div></div>
+  <div class="main"><table class="rt">
+    <tr><td class="c">Abscess (any site, including pilonidal), paronychia, infected ingrown toenail, infected / inflamed cyst</td>
+        <td class="d"><b>Casualty</b> (Dept. of Surgery abscess I&amp;D protocol)</td></tr>
+    <tr class="note"><td colspan="2">Once settled, re-refer a toenail or cyst to this clinic (cyst: 6 weeks or more).</td></tr>
+  </table></div>
+</section>
+
+<section class="row">
+  <div class="side step"><span class="num">2</span><div><p class="q">Is the patient under 12 years old?</p><p class="lab nx">If NO: go to step 3</p></div></div>
+  <div class="main"><table class="rt">
+    <tr><td class="c">Age under 12 years, <b>except if circumcision; see step&nbsp;5</b></td><td class="d"><b>Pediatric surgery</b>, New Maternity Hospital</td></tr>
+  </table></div>
+</section>
+
+<section class="row">
+  <div class="side step"><span class="num">3</span><div><p class="q">Is the lesion at a special site?</p><p class="lab nx">If NO: go to step 4</p></div></div>
+  <div class="main"><table class="rt">
+    <tr><td class="c">Face</td><td class="d"><b>Plastics triage OPD</b> (Wed) or <b>surgical dermatology</b>, Dermatology Department (OPD 10, Mon)</td></tr>
+    <tr><td class="c">Ear or nose</td><td class="d"><b>ENT</b> or <b>plastics triage OPD</b> (Wed)</td></tr>
+    <tr><td class="c">Around the eye (periorbital)</td><td class="d"><b>Ophthalmology</b></td></tr>
+    <tr><td class="c">Neck lumps, lymph nodes, thyroid, salivary glands</td><td class="d"><b>ENT</b> or <b>endocrine surgical unit</b></td></tr>
+    <tr><td class="c">Breast, except gynecomastia; see step&nbsp;5</td><td class="d"><b>Breast surgical unit</b></td></tr>
+    <tr><td class="c">Hand, fingers, palm, <b>except if vascular lesion; see step&nbsp;4</b></td><td class="d"><b>Orthopedic triage clinic</b> (no appointment needed)</td></tr>
+    <tr><td class="c">Foot in a diabetic patient: any diabetes-related problem (e.g. ulcer, non-healing wound, callus, numb or poorly perfused foot)</td><td class="d"><b>Consultation to diabetic foot</b></td></tr>
+    <tr><td class="c">Genital or perianal</td><td class="d"><b>Urology</b> or <b>colorectal surgical unit</b></td></tr>
+    <tr><td class="c">Axilla, cubital or popliteal fossa, posterior neck triangle; over a major vessel, nerve, or implant (port, pacemaker)</td><td class="d"><b>Consultant-led surgical unit</b></td></tr>
+  </table></div>
+</section>
+
+<section class="row">
+  <div class="side step"><span class="num">4</span><div><p class="q">Is there a red flag, or is the diagnosis unclear?</p><p class="qnote">Red flags: skin <span class="ref a">Box A.3</span>, lump <span class="ref a">Box A.4</span></p><p class="lab nx">If NO: go to step 5</p></div></div>
+  <div class="main"><table class="rt">
+    <tr><td class="c"><b>Vascular lesion:</b> Kaposi sarcoma, haemangioma, glomus tumour (fingernail mass), vascular malformation, pyogenic granuloma, pulsatile or compressible bluish lump</td><td class="d"><b>Vascular surgery</b></td></tr>
+    <tr><td class="c"><b>Skin lesion:</b> any red flag <span class="ref a">Box A.3</span>, or diagnosis unclear</td><td class="d"><b>Surgical dermatology</b>, Dermatology Department (OPD 10, Mon) <span class="ref c">Box C</span></td></tr>
+    <tr><td class="c"><b>Lump:</b> any red flag <span class="ref a">Box A.4</span>; diagnosis, depth, or size unclear; lipoma 5 cm or larger (longest diameter), deep to fascia, or intramuscular; groin lump</td><td class="d"><b>Soft tissue ultrasound, then revisit OPD 2</b> within 4 weeks <span class="ref b">Box B</span></td></tr>
+  </table></div>
+</section>
+
+<section class="row">
+  <div class="side step"><span class="num">5</span><div><p class="q">Is it outside what minor OT does?</p><p class="lab nx">If NO: go to step 6</p></div></div>
+  <div class="main"><table class="rt">
+    <tr><td class="c"><b>Circumcision, less than 6 months old.</b> Minor OT does circumcision only under 6 months of age, never by direct booking</td><td class="d"><b>Circumcision clinic</b>, OPD 13 (Wed) first</td></tr>
+    <tr><td class="c"><b>Circumcision, 6 months old or more</b></td><td class="d"><b>Pediatric surgery</b>, New Maternity Hospital</td></tr>
+    <tr><td class="c">Not a lipoma, epidermoid / sebaceous cyst, skin tag, or ingrown toenail (e.g. hernia, hemorrhoids); or recurrent</td><td class="d"><b>Consultant-led surgical unit</b></td></tr>
+    <tr><td class="c">Gynecomastia. <b>Request a breast ultrasound to be done at Jaber Hospital first.</b></td><td class="d"><b>Albabtain Hospital</b>, with a referral</td></tr>
+    <tr><td class="c">Cosmetic-only request, or keloid-prone skin</td><td class="d"><b>Plastic surgery triage OPD</b> (Wed)</td></tr>
+  </table></div>
+</section>
+
+<section class="row">
+  <div class="side step"><span class="num">6</span><div><p class="q">Is the patient unfit for local anesthesia alone?</p><p class="lab nx">If NO: refer to minor OT</p></div></div>
+  <div class="main"><table class="rt">
+    <tr><td class="c">Any one of the following</td><td class="d"><b>Consultant-led surgical unit</b> (main OT)</td></tr>
+    <tr><td colspan="2">
+      <ul class="sq two">
+        <li>ASA III or higher</li>
+        <li>Uncontrolled diabetes (HbA1c above 8.5%, or glucose above 15 mmol/L on the day)</li>
+        <li>Immunosuppression (steroids, chemotherapy, transplant)</li>
+        <li>Any anticoagulant, or any antiplatelet other than aspirin alone</li>
+        <li>Bleeding disorder</li>
+        <li>Local anesthetic allergy</li>
+        <li>Needs GA or sedation (anxious, cannot cooperate, more than 2 lesions)</li>
+        <li>Pacemaker or ICD when diathermy is planned</li>
+        <li>Any doubt about fitness</li>
+      </ul>
+    </td></tr>
+  </table></div>
+</section>
+
+<div class="sechead incl">
+  <h2>Inclusion criteria</h2>
+  <p class="lab">All six steps no: write the note in the system <span class="ref d">Box D</span>, then book minor OT</p>
+</div>
+
+<section class="row inc">
+  <div class="side"><p class="lab">All six no</p><p class="accept">Refer to minor OT</p></div>
+  <div class="main"><table class="kv">
+    <tr><td class="k">Patient</td><td>12 or older; ASA I-II; cooperative; no antithrombotic other than aspirin alone. <b>CBC and coagulation profile</b> done at least 1 week before the appointment.</td></tr>
+    <tr><td class="k">Lesion</td><td>Lipoma, epidermoid / sebaceous cyst, skin tag, or ingrown toenail; not infected; no red flags <span class="ref a">Box A.3, A.4</span>.</td></tr>
+    <tr><td class="k">Site</td><td>Scalp, trunk, back, limbs, or feet.</td></tr>
+    <tr><td class="k">Size and depth</td><td>Under 5 cm longest diameter <span class="ref a">Box A.1</span>, superficial <span class="ref a">Box A.2</span>.</td></tr>
+  </table></div>
+</section>
+
+<!-- ================================================================ PAGE 2 -->
+<div class="p2">
+<div class="p2head">
+  <h2>Reference boxes</h2>
+  <p class="lab">Each box has its own colour. Page 1 highlights the box name in the same colour.</p>
+</div>
+
+<section class="row box a">
+  <div class="side step"><span class="num">A</span><div><p class="lab">Box</p><p class="q">Definitions and red flags</p></div></div>
+  <div class="main"><table class="kv">
+    <tr><td class="k">A.1 Size</td><td>Longest diameter, measured with a tape and recorded in cm in the note.</td></tr>
+    <tr><td class="k">A.2 Superficial</td><td>In the subcutaneous tissue and mobile. Fixed, tethered, or unclear depth is not superficial.</td></tr>
+    <tr><td class="k">A.3 Red flags: skin lesion</td><td><ul class="sq">
+      <li>Pigmented lesion with <b>any one ABCDE warning sign of melanoma (skin cancer)</b>: <b>A</b>symmetry · irregular <b>B</b>order · <b>C</b>olor variation · <b>D</b>iameter over 6 mm · <b>E</b>volving (any change in size, shape or color)</li>
+      <li>Ulcer or lesion not healed after 4 weeks</li>
+      <li>Bleeding without trauma</li>
+      <li>Palpable regional lymph node over 1 cm</li></ul></td></tr>
+    <tr><td class="k">A.4 Red flags: lump</td><td><ul class="sq">
+      <li>5 cm or larger in its <b>longest diameter</b></li>
+      <li>Deep to fascia; hard or fixed</li>
+      <li>Painful without infection</li>
+      <li>Growing, or clearly larger within 3 months</li>
+      <li>Recurrence after excision</li>
+      <li>Palpable regional lymph node over 1 cm</li></ul></td></tr>
+  </table></div>
+</section>
+
+<section class="row box b">
+  <div class="side step"><span class="num">B</span><div><p class="lab">Box</p><p class="q">Soft tissue ultrasound pathway</p></div></div>
+  <div class="main"><table class="kv">
+    <tr><td class="k">Use for</td><td>A lump with any lump red flag <span class="ref a">Box A.4</span>, or uncertain diagnosis, depth, or size; lipoma 5 cm or larger (longest diameter), deep to fascia, or intramuscular; any groin lump (rule out hernia or aneurysm). Skin lesions go to <span class="ref c">Box C</span> instead.</td></tr>
+    <tr><td class="k">What to do</td><td>1. Request a soft tissue ultrasound.<br>2. Book a revisit OPD 2 within 4 weeks.<br>3. <b>Write the note in the system before the patient leaves</b> <span class="ref d">Box D</span>.</td></tr>
+    <tr><td class="k">At the revisit</td><td>Make the diagnosis with the result, then escalate: specialist OPD, or minor OT only if the inclusion criteria are met.</td></tr>
+  </table></div>
+</section>
+
+<section class="row box c">
+  <div class="side step"><span class="num">C</span><div><p class="lab">Box</p><p class="q">Surgical dermatology (Dermatology Department)</p></div></div>
+  <div class="main"><table class="kv">
+    <tr><td class="k">Refer to</td><td>Surgical dermatology clinic, Dermatology Department, OPD 10, Mondays. <b>This is a Dermatology Department clinic, not part of the Department of Surgery.</b></td></tr>
+    <tr><td class="k">Use for</td><td>A <b>skin lesion</b> (epidermis or dermis) with any skin red flag <span class="ref a">Box A.3</span>, a non-healing lesion, suspected skin cancer, or a diagnosis the triage doctor cannot make.</td></tr>
+  </table></div>
+</section>
+
+<section class="row box d">
+  <div class="side step"><span class="num">D</span><div><p class="lab">Box</p><p class="q">Notes and referral fields</p></div></div>
+  <div class="main"><table class="kv">
+    <tr><td class="k">Note in the system</td><td><b>Every patient seen in this clinic MUST have a note written in the system</b>, and every referral to minor OT before booking: history, examination, working diagnosis, and plan (reason for minor OT). <b>Revisit patients:</b> record what was requested and why, so the revisit doctor can act on it.</td></tr>
+    <tr><td class="k">Required fields</td><td>Site; size (cm); duration; growth or change; imaging if any; current medications (especially anticoagulants / antiplatelets); comorbidities; allergies.</td></tr>
+    <tr><td class="k">Incomplete referral</td><td>No note or missing fields: returned to the referrer to complete. The patient is not discharged.</td></tr>
+  </table></div>
+</section>
+<section class="row approval">
+  <div class="side"><p class="lab">Approval</p><p class="q">Approved for use in the triage clinic</p></div>
+  <div class="main">
+    <div class="sig">
+      <div><div class="line"></div>
+        <p class="cap"><b>Dr. Sulaiman AlMazeedi</b><br>Chief of Surgery, Jaber Al-Ahmad Hospital<br>Head of Surgery Department Council</p></div>
+      <div><div class="line"></div><p class="cap"><span class="lab">Date</span></p></div>
+    </div>
+  </div>
+  <p class="creator">Prepared by Dr. Mohammed Alterki, Assistant Registrar, General Surgery</p>
+</section>
+</div>
+
+</body>
+</html>
