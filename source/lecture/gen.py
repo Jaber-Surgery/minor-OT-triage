@@ -80,8 +80,7 @@ D_NOTE = ('<b>Every patient seen in this clinic MUST have a note written in the 
 D_REV = 'Record what was requested and why, so the revisit doctor can act on it.'
 D_FIELDS = ('Site; size (cm); duration; growth or change; imaging if any; current '
             'medications (especially anticoagulants / antiplatelets); comorbidities; allergies.')
-D_INC = ('No note or missing fields: returned to the referrer to complete. '
-         'The patient is not discharged.')
+D_INC = 'No booking for minor OT.'
 A1 = 'Longest diameter, measured with a tape and recorded in cm in the note.'
 A2 = ('In the subcutaneous tissue and mobile. Fixed, tethered, or unclear depth is not '
       'superficial.')
