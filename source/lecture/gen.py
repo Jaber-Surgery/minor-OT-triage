@@ -272,7 +272,6 @@ INC = '''<div class="inc">
 <p class="kvi"><b>Lesion</b> Lipoma, epidermoid or sebaceous cyst, skin tag, or ingrown toenail; not infected; no red flags ({a3}, {a4}).</p>
 <p class="kvi"><b>Site</b> Scalp, trunk, back, limbs, or feet.</p>
 <p class="kvi"><b>Size and depth</b> Under 5 cm longest diameter ({a1}), superficial ({a2}).</p>
-<p class="kvi"><b>Bloods</b> CBC and coagulation profile done at least 1 week before the minor OT appointment.</p>
 </div>'''.format(a3=ref("A.3"), a4=ref("A.4"), a1=ref("A.1"), a2=ref("A.2"))
 
 ACC_HEAD = '''<div class="acchead"><p class="acck">ALL SIX NO</p><h2 class="t">Refer to the minor OT</h2></div>'''
@@ -281,12 +280,12 @@ S["acceptA"] = section("accept", ACC_HEAD + "\n" + INC + '''
 <div class="boxes">
 ''' + box("A.1", "Size", f'<p class="kvp">{A1}</p>') + "\n" + box("A.2", "Superficial", f'<p class="kvp">{A2}</p>') + "\n</div>\n"
     + f'<p class="pointer">Before booking: write the note in the system ({ref("D")}). No note, no booking.</p>',
- "Six NOs: this is the minor OT patient. Every minor OT patient needs a CBC and a coagulation profile done at least a week before the appointment. Check the inclusion list once more, measure the lesion with a tape and record it in centimetres, and confirm it is superficial. Then write the note before booking. No note, no booking.", cls="accept")
+ "Six NOs: this is the minor OT patient. Check the inclusion list once more, measure the lesion with a tape and record it in centimetres, and confirm it is superficial. Then write the note before booking. No note, no booking.", cls="accept")
 
 S["acceptB"] = section("accept", ACC_HEAD + "\n" + INC + f'''
 <p class="pointer">{ref("A.1")} and {ref("A.2")} define size and superficial: next slide.</p>
 <p class="pointer">Before booking: write the note in the system ({ref("D")}). No note, no booking.</p>''',
- "Six NOs: this is the minor OT patient. Every minor OT patient needs a CBC and a coagulation profile done at least a week before the appointment. Check the inclusion list once more. Size and superficial are defined in Box A.1 and A.2 on the next slide. Then write the note before booking. No note, no booking.", cls="accept")
+ "Six NOs: this is the minor OT patient. Check the inclusion list once more. Size and superficial are defined in Box A.1 and A.2 on the next slide. Then write the note before booking. No note, no booking.", cls="accept")
 
 S["boxA12"] = section("boxA12", f'''<p class="eyebrow">Reference box · used for referral to the minor OT</p>
 <h2 class="t">{ref("A.1")} and {ref("A.2")} Size and superficial</h2>
@@ -316,7 +315,7 @@ S["cases1"] = section("cases1", '''<p class="eyebrow">Practice</p>
 S["answers1"] = section("answers1", '''<p class="eyebrow">Practice · answers</p>
 <h2 class="t">Where does each patient go?</h2>
 <div class="cases">'''
-    + ans(1, C1, "Steps 1 to 6: all NO", "Refer to the minor OT. Write the note; CBC and coagulation profile at least 1 week before.")
+    + ans(1, C1, "Steps 1 to 6: all NO", "Refer to the minor OT. Write the note before booking.")
     + ans(2, C2, "Step 1: YES (abscess)", "Casualty, per the abscess I&amp;D protocol")
     + ans(3, C3, "Step 2: circumcision exception. Step 5: less than 6 months old", "Circumcision clinic, OPD 13 (Wed) first")
     + "</div>",
