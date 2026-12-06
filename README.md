@@ -46,7 +46,7 @@ Files opened from the repository's own folders are not counted, so the PDFs are 
 
 - Dr. Mohammed Alterki, Assistant Registrar, General Surgery (protocol and lecture)
 - Dr. Futoon Almutairi, Assistant Registrar, General Surgery (lecture)
-- Dr. Zaid Idrees, Assistant Registrar, General Surgery (lecture)
+- Dr. Nermin Mahmoud, Assistant Registrar, General Surgery (lecture)
 
 Approval: Dr. Sulaiman AlMazeedi, Chief of Surgery, Jaber Al-Ahmad Hospital (signature on the printed protocol).
 

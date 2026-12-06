@@ -96,7 +96,7 @@ S["cover"] = f'''<section id="cover" class="cover" data-transition="fade">
 <div class="cline"></div>
 <p class="cby">Dr. Mohammed Alterki · Assistant Registrar, General Surgery</p>
 <p class="cby">Dr. Futoon Almutairi · Assistant Registrar, General Surgery</p>
-<p class="cby">Dr. Zaid Idrees · Assistant Registrar, General Surgery</p>
+<p class="cby">Dr. Nermin Mahmoud · Assistant Registrar, General Surgery</p>
 <aside>Welcome. This session covers one thing: how the triage clinic decides which patients are referred to the minor OT, and where every other patient goes instead. By the end you should be able to take any referral and run it through six yes or no questions.</aside>
 </section>
 '''
